@@ -3,6 +3,7 @@
 * シグモイド関数
 * tanh
 * ReLU
+* ソフトマックス
 * Leaky ReLU (LReLU)
 * Parametric ReLU (PReLU)
 * Randomized ReLU (RReLU)
