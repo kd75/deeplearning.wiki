@@ -1,6 +1,7 @@
 Welcome to the deeplearning wiki!
 
 # 学習率
+* 固定値（0.1とか、0.01とか）
 * モメンタム
 * Nesterovモメンタム
 * Adagrad　モメンタムを使わず学習率を直接置き換える
