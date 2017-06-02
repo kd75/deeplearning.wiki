@@ -35,3 +35,11 @@
 ## データセットの正規化
 * 白色化　平均０、分散１になるように正規化すること
 * Batch Normalization　正規化をミニバッチごとに行う。学習率を大きくしてもうまくいく。ドロップアウトしなくても汎用性が高い。
+
+## CNN (Convolutional neural networks)
+* 畳み込み
+* プーリング
+
+## RNN (Recurrent neural networks)
+* LSTM
+* GRU
