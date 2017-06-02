@@ -1,6 +1,8 @@
 Welcome to the deeplearning wiki!
 
 ## データセットの正規化
+* 白色化
+* Batch Normalization　正規化をミニバッチごとに行う
 
 ## 学習率
 * 固定値（0.1とか、0.01とか）
