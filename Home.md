@@ -56,6 +56,7 @@
 ## RNN (Recurrent neural networks)
 * Backpropagation Through Time
 * LSTM
+** CEC
 * GRU
 
 ## 自動生成
