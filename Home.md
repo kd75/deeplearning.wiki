@@ -67,7 +67,7 @@
     * 更新ゲート
 * BiRNN (Bidirectional RNN)　過去から未来、未来から過去の２方向の時系列の依存関係を考慮するRNN
 * RNN Encoder-Decoder
-    * Sequence-to-Sequenceモデル　入力だけでなく、出力も時系列データとして得られる
+    * Sequence-to-Sequenceモデル　入力だけでなく、出力も時系列データとして得られる。入出力が文章である自然言語処理によく用いられる。たとえば、翻訳や質問への回答など。
 
 ## 自動生成
 * GAN
