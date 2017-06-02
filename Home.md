@@ -43,3 +43,7 @@
 ## RNN (Recurrent neural networks)
 * LSTM
 * GRU
+
+## 自動生成
+* GAN
+* VAE
