@@ -3,10 +3,13 @@
 * シグモイド関数
 * tanh
 * ReLU
-* LReLU
-* PReLU
+* Leaky ReLU (LReLU)
+* Parametric ReLU (PReLU)
+* Randomized ReLU (RReLU)
+* Exponential Liner Units (ELU)
 
 ## ドロップアウト
+学習の際に、ランダムにニューロンを除外する。テスト・予測の際にはドロップアウトさせず、ドロップアウト確率を重みWに掛けて使う。
 
 ## 重みの初期化
 * 平均０、分散１となる乱数
