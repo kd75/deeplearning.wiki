@@ -7,3 +7,6 @@ Welcome to the deeplearning wiki!
 * Adadelta　Adagradの問題解決版
 * RMSprop
 * Adam
+
+# 学習回数（エポック数）
+* Early Stopping
