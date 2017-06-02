@@ -56,6 +56,7 @@
 ## RNN (Recurrent neural networks)
 * Backpropagation Through Time
 * LSTM
+    * LSTMブロック
     * CEC
     * 入力ゲート
     * 出力ゲート
