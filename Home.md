@@ -1,6 +1,8 @@
 Welcome to the deeplearning wiki!
 
-# 学習率
+## データセットの正規化
+
+## 学習率
 * 固定値（0.1とか、0.01とか）
 * モメンタム
 * Nesterovモメンタム
@@ -9,5 +11,5 @@ Welcome to the deeplearning wiki!
 * RMSprop
 * Adam
 
-# 学習回数（エポック数）
+## 学習回数（エポック数）
 * Early Stopping
