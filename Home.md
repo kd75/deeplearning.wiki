@@ -16,6 +16,8 @@
 * LeCun
 * Glorot
 * He
+* Auto Encoder
+* Fine Tuning
 
 ## 学習率
 * 固定値（0.1とか、0.01とか）
