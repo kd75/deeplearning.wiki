@@ -45,6 +45,7 @@
 * プーリング
 
 ## RNN (Recurrent neural networks)
+* Backpropagation Through Time
 * LSTM
 * GRU
 
