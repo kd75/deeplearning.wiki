@@ -1,5 +1,3 @@
-Welcome to the deeplearning wiki!
-
 ## データセットの正規化
 * 白色化
 * Batch Normalization　正規化をミニバッチごとに行う
