@@ -17,7 +17,7 @@
 * Glorot
 * He
 * Auto Encoder
-* Fine Tuning
+* Fine Tuning (転移学習)
 
 ## 学習率
 * 固定値（0.1とか、0.01とか）
