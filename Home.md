@@ -56,7 +56,11 @@
 ## RNN (Recurrent neural networks)
 * Backpropagation Through Time
 * LSTM
- * CEC
+    * CEC
+    * 入力ゲート
+    * 出力ゲート
+    * 忘却ゲート
+    * 覗き穴結合
 * GRU
 
 ## 自動生成
