@@ -66,6 +66,7 @@
     * リセットゲート
     * 更新ゲート
 * BiRNN (Bidirectional RNN)　過去から未来、未来から過去の２方向の時系列の依存関係を考慮するRNN
+* RNN Encoder-Decoder
 
 ## 自動生成
 * GAN
