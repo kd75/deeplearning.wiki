@@ -83,3 +83,13 @@
 ## 自動生成
 * GAN
 * VAE
+
+## ライブラリ
+* Tensorflow
+* Theano
+* Caffe
+* Chainer
+* Keras
+* Numpy
+* Scipy
+* Matplolib
