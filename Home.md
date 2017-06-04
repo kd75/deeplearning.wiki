@@ -75,6 +75,8 @@
 * 畳み込み
 * プーリング
 
+## R-CNN (Regions with CNN)
+
 ## RNN (Recurrent neural networks)
 * Backpropagation Through Time
 * LSTM
