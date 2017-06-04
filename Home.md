@@ -93,6 +93,7 @@
 * Theano
 * Caffe
 * Chainer
+* Torch
 * Keras
 * Numpy
 * Scipy
