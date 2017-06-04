@@ -76,6 +76,7 @@
 * プーリング
 
 ## R-CNN (Regions with CNN)
+一般物体検出アルゴリズム
 
 ## RNN (Recurrent neural networks)
 * Backpropagation Through Time
