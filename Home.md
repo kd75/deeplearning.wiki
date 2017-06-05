@@ -114,8 +114,10 @@ Adagradの問題解決版
 ### Faster R-CNN
 
 ## 自動生成
-* GAN
-* VAE
+### GAN
+### DCGAN
+GANに対して畳み込みニューラルネットワークを適用し、うまく学習が成立するようにしたもの
+### VAE
 
 ## ライブラリ
 * Tensorflow
