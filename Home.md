@@ -90,7 +90,7 @@ Adagradの問題解決版
 物体検出のタスクに対してもCNNのアルゴリズムを上手く応用できないかという課題を解く先駆けとなったアルゴリズム。
 ### Fast R-CNN
 
-## RNN (Recurrent neural networks)
+## 再帰型ニューラルネット（Recurrent neural networks：RNN）
 ### Backpropagation Through Time
 ### LSTM
 #### LSTMブロック
