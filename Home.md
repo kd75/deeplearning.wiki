@@ -29,20 +29,20 @@
 ### 制約ボルツマンマシン
 
 ## 活性化関数
-* 恒等関数（恒等写像）
-* ステップ関数
-* シグモイド関数（ロジスティック関数）
-* tanh
-* ReLU
-* ソフトマックス
-* Leaky ReLU (LReLU)
-* Parametric ReLU (PReLU)
-* Randomized ReLU (RReLU)
-* Exponential Liner Units (ELU)
+### 恒等関数（恒等写像）
+### ステップ関数
+### シグモイド関数（ロジスティック関数）
+### tanh
+### ReLU
+### ソフトマックス
+### Leaky ReLU (LReLU)
+### Parametric ReLU (PReLU)
+### Randomized ReLU (RReLU)
+### Exponential Liner Units (ELU)
 
 ## 損失関数（誤差関数）
-* 二乗誤差
-* 交差エントロピー
+### 二乗誤差
+### 交差エントロピー
 
 ## 重みの初期化
 ### 平均０、分散１となる乱数
@@ -54,22 +54,22 @@
 ### Fine Tuning (転移学習)
 
 ## 学習率
-* 固定値（0.1とか、0.01とか）
-* モメンタム
-* Nesterovモメンタム
+### 固定値（0.1とか、0.01とか）
+### モメンタム
+### Nesterovモメンタム
 ### Adagrad
 モメンタムを使わず学習率を直接置き換える
 ### Adadelta
 Adagradの問題解決版
-* RMSprop
-* Adam
+### RMSprop
+### Adam
 
 ## 学習回数（エポック数）
-* Early Stopping（早期終了）
+### Early Stopping（早期終了）
 
 ## 正則化
-* 重み減衰
-* 重み上限
+### 重み減衰
+### 重み上限
 
 ## データセットの正規化（標準化）
 基本的な正規化は、平均０、分散１になるようにすること
@@ -81,8 +81,8 @@ Adagradの問題解決版
 
 ## 畳み込みニューラルネット（Convolutional neural networks：CNN）
 畳み込み層、プーリング層と呼ばれる特別な２層を含む順伝播型ネットワーク。おもに画像認識に利用される。
-* 畳み込み
-* プーリング
+### 畳み込み
+### プーリング
 
 ## 再帰型ニューラルネット（Recurrent neural networks：RNN）
 ### Backpropagation Through Time
@@ -103,8 +103,8 @@ Adagradの問題解決版
 入力だけでなく、出力も時系列データとして得られる。入出力が文章である自然言語処理によく用いられる。たとえば、翻訳や質問への回答など。
 
 ## 自然言語処理
-* one-hotエンコーディング
-* パディング
+### one-hotエンコーディング
+### パディング
 
 ## 一般物体検出アルゴリズム
 一般物体検出とは、ある画像の中から定められた物体の位置とカテゴリー(クラス)を検出すること
@@ -120,12 +120,12 @@ GANに対して畳み込みニューラルネットワークを適用し、う�
 ### VAE
 
 ## ライブラリ
-* Tensorflow
-* Theano
-* Caffe
-* Chainer
-* Torch
-* Keras
-* Numpy
-* Scipy
-* Matplolib
+### Tensorflow
+### Theano
+### Caffe
+### Chainer
+### Torch
+### Keras
+### Numpy
+### Scipy
+### Matplolib
