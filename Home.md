@@ -55,8 +55,10 @@
 * 固定値（0.1とか、0.01とか）
 * モメンタム
 * Nesterovモメンタム
-* Adagrad　モメンタムを使わず学習率を直接置き換える
-* Adadelta　Adagradの問題解決版
+### Adagrad
+モメンタムを使わず学習率を直接置き換える
+### Adadelta
+Adagradの問題解決版
 * RMSprop
 * Adam
 
@@ -68,8 +70,10 @@
 * 重み上限
 
 ## データセットの正規化
-* 白色化　平均０、分散１になるように正規化すること
-* Batch Normalization　正規化をミニバッチごとに行う。学習率を大きくしてもうまくいく。ドロップアウトしなくても汎用性が高い。
+### 白色化
+平均０、分散１になるように正規化すること
+### Batch Normalization
+正規化をミニバッチごとに行う。学習率を大きくしてもうまくいく。ドロップアウトしなくても汎用性が高い。
 
 ## CNN (Convolutional neural networks)
 * 畳み込み
@@ -82,20 +86,22 @@
 ### Fast R-CNN
 
 ## RNN (Recurrent neural networks)
-* Backpropagation Through Time
-* LSTM
-    * LSTMブロック
-    * CEC
-    * 入力ゲート
-    * 出力ゲート
-    * 忘却ゲート
-    * 覗き穴結合
-* GRU
-    * リセットゲート
-    * 更新ゲート
-* BiRNN (Bidirectional RNN)　過去から未来、未来から過去の２方向の時系列の依存関係を考慮するRNN
-* RNN Encoder-Decoder
-    * Sequence-to-Sequenceモデル　入力だけでなく、出力も時系列データとして得られる。入出力が文章である自然言語処理によく用いられる。たとえば、翻訳や質問への回答など。
+### Backpropagation Through Time
+### LSTM
+#### LSTMブロック
+#### CEC
+#### 入力ゲート
+#### 出力ゲート
+#### 忘却ゲート
+#### 覗き穴結合
+### GRU
+#### リセットゲート
+#### 更新ゲート
+### BiRNN (Bidirectional RNN)
+過去から未来、未来から過去の２方向の時系列の依存関係を考慮するRNN
+### RNN Encoder-Decoder
+#### Sequence-to-Sequenceモデル
+入力だけでなく、出力も時系列データとして得られる。入出力が文章である自然言語処理によく用いられる。たとえば、翻訳や質問への回答など。
 
 ## 自然言語処理
 * one-hotエンコーディング
