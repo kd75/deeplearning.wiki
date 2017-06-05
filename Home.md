@@ -79,7 +79,8 @@ Adagradの問題解決版
 ### Batch Normalization
 正規化をミニバッチごとに行う。学習率を大きくしてもうまくいく。ドロップアウトしなくても汎用性が高い。
 
-## CNN (Convolutional neural networks)
+## 畳み込みニューラルネット（Convolutional neural networks：CNN）
+畳み込み層、プーリング層と呼ばれる特別な２層を含む順伝播型ネットワーク。おもに画像認識に利用される。
 * 畳み込み
 * プーリング
 
