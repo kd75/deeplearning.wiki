@@ -75,8 +75,10 @@
 * 畳み込み
 * プーリング
 
-## R-CNN (Regions with CNN)
-一般物体検出アルゴリズム
+## 一般物体検出アルゴリズム
+一般物体検出とは、ある画像の中から定められた物体の位置とカテゴリー(クラス)を検出すること
+#### R-CNN (Regions with CNN)
+物体検出のタスクに対してもCNNのアルゴリズムを上手く応用できないかという課題を解く先駆けとなったアルゴリズム。
 
 ## RNN (Recurrent neural networks)
 * Backpropagation Through Time
